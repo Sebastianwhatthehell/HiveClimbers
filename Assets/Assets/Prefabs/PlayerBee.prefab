@@ -14,9 +14,9 @@ GameObject:
   - component: {fileID: 7698494488336987670}
   - component: {fileID: 584254930220289432}
   - component: {fileID: 1517763310198690675}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: PlayerBee
-  m_TagString: Untagged
+  m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -209,7 +209,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1758636091014398316}
   - component: {fileID: 8841558988894517817}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Stinger
   m_TagString: Untagged
   m_Icon: {fileID: 0}

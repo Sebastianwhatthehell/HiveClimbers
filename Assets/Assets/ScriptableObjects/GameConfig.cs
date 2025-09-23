@@ -16,7 +16,7 @@ public class GameConfig : ScriptableObject
     [Min(0)] public int playerExtraLives = 3;
 
     [Tooltip("Tiles per second. Values block specifies 1 tile/s.")]
-    [Min(0f)] public float maxMoveSpeed = 4f; // tiles/s
+    [Min(0f)] public float maxMoveSpeed = 5f; // tiles/s
 
     [Tooltip("Speed fraction required to break a comb block (3/4 in GDD).")]
     [Range(0f, 2f)] public float blockBreakSpeedFactor = 0.75f;
@@ -29,16 +29,16 @@ public class GameConfig : ScriptableObject
 
     [Header("Physics")]
     [Tooltip("Vertical impulse applied per flap (in tiles/sec).")]
-    [Min(0f)] public float flapImpulse = 2.0f;
+    [Min(0f)] public float flapImpulse = 3.0f;
 
     [Tooltip("Horizontal impulse when holding L/R during a flap.")]
-    [Min(0f)] public float horizontalImpulse = 2.0f;
+    [Min(0f)] public float horizontalImpulse = 3.0f;
 
     [Tooltip("Downward acceleration applied manually (tiles/sec^2) for 'weak gravity'.")]
     [Min(0f)] public float gravity = 3.5f;
 
     [Tooltip("Air damping factor for momentum (higher = more damping).")]
-    [Min(0f)] public float airFriction = 0.8f;
+    [Min(0f)] public float airFriction = 0f;
 
     [Tooltip("Energy kept after wall/enemy-body bounces (0..1).")]
     [Range(0f, 1f)] public float wallBounceDampen = 0.6f;

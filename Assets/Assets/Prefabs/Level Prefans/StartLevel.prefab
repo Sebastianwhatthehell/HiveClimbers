@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 6684626225097471949}
   - component: {fileID: 8443457736592371221}
   - component: {fileID: -763381941188789800}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: StartLevel
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -928,7 +928,7 @@ GameObject:
   - component: {fileID: 6085638786284654922}
   - component: {fileID: 3237188956635632779}
   - component: {fileID: 1716149645217624819}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: SpawnLeftDown
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1102,7 +1102,7 @@ GameObject:
   - component: {fileID: 7929298622880380575}
   - component: {fileID: 5002592410834779613}
   - component: {fileID: 5320763849858204332}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: SpawnRightDown
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1276,7 +1276,7 @@ GameObject:
   - component: {fileID: 4419165063259238034}
   - component: {fileID: 3478521096061039301}
   - component: {fileID: 6853194445572785094}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: SpawnRightUp
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1450,7 +1450,7 @@ GameObject:
   - component: {fileID: 1233599807991170247}
   - component: {fileID: 7216681356746530704}
   - component: {fileID: 3672334084358357249}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: SpawnLeftUp
   m_TagString: Untagged
   m_Icon: {fileID: 0}

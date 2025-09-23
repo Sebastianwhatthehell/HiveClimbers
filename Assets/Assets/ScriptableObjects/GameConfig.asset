@@ -14,19 +14,19 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GameConfig
   numberOfLevels: 10
   playerExtraLives: 3
-  maxMoveSpeed: 2
+  maxMoveSpeed: 5
   blockBreakSpeedFactor: 0.75
   maxEnemiesPerSubsection: 10
   bossHealth: 3
-  flapImpulse: 2
-  horizontalImpulse: 2
+  flapImpulse: 3
+  horizontalImpulse: 3
   gravity: 3.5
-  airFriction: 0.8
+  airFriction: 0
   wallBounceDampen: 0.6
   stingerBounceDampen: 1
   respawnInvincibleTime: 1.2
   sectionRevealFreeze: 0.8
-  cameraScrollTime: 1.2
+  cameraScrollTime: 2
   scoreWorkerBee: 200
   scoreCaretakerBee: 200
   scoreLarva: 200
